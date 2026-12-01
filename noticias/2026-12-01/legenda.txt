@@ -1,0 +1,15 @@
+Os projetos do Claude ganharam um novo formato! 🧭
+
+Em 30 de novembro, a Anthropic anunciou, em beta nos planos Team e Enterprise, os projetos redesenhados: em vez de uma pasta de conversas, você descreve o trabalho numa conversa principal (o coordenador) e o Claude cria e cuida de várias threads em paralelo.
+🧵 Cada tarefa vira uma thread, e você vê num só lugar o que terminou e o que precisa de você
+📋 Instruções do projeto valem para toda thread nova; a memória do projeto vale para threads em nuvem
+🗂️ Projetos antigos viram "projetos clássicos" e continuam funcionando
+⚙️ O Owner liga em Organization settings > Projects
+📅 No Team elegível, começa a ligar sozinho em 9 de dezembro, a menos que um Owner escolha Keep disabled; no Enterprise, só quando um Owner ligar
+⚠️ Um projeto gasta o limite do plano mais rápido que uma conversa só; preços não mudam
+
+Você usaria um coordenador de trabalho? Conta nos comentários!
+Saiba mais em claude.com/resources/articles
+
+Fonte: Anthropic (claude.com/resources/articles) · Resumo e adaptação não oficial
+#Claude #Anthropic #InteligenciaArtificial #ZeniteWeb
