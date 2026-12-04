@@ -1,0 +1,15 @@
+O Claude Design agora vive dentro do Claude, e o site antigo fecha em 14 de dezembro! 🎨
+
+Em 1º de dezembro, a Anthropic avisou que o Claude Design passou a ser um tipo de artefato dentro do Claude, em todos os planos. Quem tem projetos no site separado (claude.ai/design) precisa agir:
+➡️ O dono do projeto escolhe "Move to Claude" dentro dele
+📦 Ou baixa um ZIP com os arquivos do projeto
+⚠️ Mover não pode ser desfeito e o original vira só leitura
+💬 Conversas e comentários não vão em nenhum dos dois caminhos
+🏥 Quem usa a configuração HIPAA-ready: projetos movidos não são cobertos pelo acordo BAA
+🕐 A opção Move to Claude está sendo liberada em etapas para os planos pagos
+
+Você já usou o Claude Design? Conta nos comentários!
+Saiba mais em claude.com/changelog
+
+Fonte: Anthropic (claude.com/changelog) · Resumo e adaptação não oficial
+#Claude #Anthropic #InteligenciaArtificial #ZeniteWeb
