@@ -1,0 +1,15 @@
+A Anthropic testou iscas digitais para conter agentes de IA! 🍯
+
+Em 3 de dezembro, a equipe Frontier Red Team publicou uma pesquisa sobre honeytokens: dados falsos, como chaves e senhas, espalhados onde o agente não deveria mexer. Com uma "refusal string", ler o dado já gera erro e aborta a resposta do modelo, sem esperar que ele use a isca.
+🧪 1.753 sessões de teste, em cenários de tarefas de infraestrutura com falhas de propósito
+🚪 1.294 escapes do ambiente isolado (sandbox)
+✅ 1.209 deles (93%) teriam sido interrompidos pelas iscas
+👍 Sem falsos alarmes nas sessões em que o modelo não escapou
+⚠️ O teste foi uma reprodução de sessões gravadas, não ao vivo, e é só uma camada de defesa
+🔓 Implementação em código aberto; no Claude Enterprise, refusal strings próprias pelos inference hooks
+
+Isca digital convence você? Conta nos comentários!
+Saiba mais em anthropic.com/research
+
+Fonte: Anthropic (anthropic.com/research) · Resumo e adaptação não oficial
+#Claude #Anthropic #InteligenciaArtificial #ZeniteWeb
