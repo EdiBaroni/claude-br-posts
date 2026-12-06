@@ -1,0 +1,15 @@
+Anthropic e OpenAI acharam fraquezas em parte da criptografia da internet! 🔐
+
+Em 5 de dezembro, as duas empresas publicaram uma declaração conjunta: ao testar modelos ainda não lançados, pesquisadores de cada uma encontraram, separadamente, fraquezas na matemática de parte da criptografia que protege a internet.
+🛡️ Dizem que não há ameaça imediata ao público e que os padrões pós-quânticos do NIST não são afetados
+📣 Reportaram logo ao governo dos EUA e decidem com ele o que divulgar
+🔒 Acesso aos achados restrito; métodos e datas não serão publicados
+🧱 Mais proteções nos modelos para não ajudar a criar ataques
+📅 Migração dos próprios sistemas para criptografia pós-quântica adiantada para o primeiro semestre de 2027
+ℹ️ A declaração não cita o algoritmo afetado nem mudanças para quem usa o Claude
+
+O que você achou da notícia? Conta nos comentários!
+Saiba mais em anthropic.com/news
+
+Fonte: Anthropic (anthropic.com/news) · Resumo e adaptação não oficial
+#Claude #Anthropic #InteligenciaArtificial #ZeniteWeb
