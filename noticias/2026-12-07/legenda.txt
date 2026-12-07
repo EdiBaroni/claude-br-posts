@@ -1,0 +1,14 @@
+Como medir o avanço da IA para saber a hora de frear? 🧭
+
+Em 4 de dezembro, Jared Kaplan, cofundador e Chief Science Officer da Anthropic, publicou um ensaio respondendo à OpenAI. O cientista-chefe de lá havia sugerido que laboratórios adotem "limites comuns" com base na perda de pré-treinamento dos modelos. Kaplan compartilha os dados da Anthropic e discute os prós e contras:
+🔍 A medida enxerga pouco: não capta o que o aprendizado por reforço acrescenta
+🎯 Pode ser manipulada com escolhas de treino
+↪️ Limitar só o pré-treino empurraria os laboratórios para mais reforço, que ele vê como possivelmente mais arriscado
+📈 A proposta é acompanhar várias medidas juntas, com avaliadores independentes dentro dos laboratórios
+⚠️ O próprio autor diz que as evidências são preliminares e que ainda não há uma ciência sólida do alinhamento
+
+Quem deve decidir o ritmo da IA? Conta nos comentários!
+Saiba mais em anthropic.com/research
+
+Fonte: Anthropic (anthropic.com/research) · Resumo e adaptação não oficial
+#Claude #Anthropic #InteligenciaArtificial #ZeniteWeb
