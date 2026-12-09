@@ -1,0 +1,14 @@
+O Claude tem nova regra contra quebra de criptografia! 🔐
+
+Em 8 de dezembro, a Anthropic atualizou a Política de Uso e as proteções cibernéticas: passa a ser proibido usar o Claude para criar métodos novos ou melhores de quebrar criptografia muito usada, ou para resolver os problemas de matemática de que a segurança dela depende.
+🛡️ As proteções valem no Claude Opus 5.5, Fable 5.2 e Mythos 5.2
+🌐 Para todos os clientes, inclusive os do Programa de Verificação Cibernética
+📉 A Anthropic espera afetar menos de 0,006% das sessões no Opus
+✅ Continua permitido adicionar criptografia a apps, achar bugs em código de criptografia e atualizar código antigo
+⚠️ Pode haver bloqueios por engano, como em teoria dos números; para avisar, /feedback no Claude Code
+
+Você concorda com essa regra? Conta nos comentários!
+Saiba mais em claude.com/changelog
+
+Fonte: Anthropic (claude.com/changelog) · Resumo e adaptação não oficial
+#Claude #Anthropic #InteligenciaArtificial #ZeniteWeb
