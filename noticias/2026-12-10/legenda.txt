@@ -1,0 +1,15 @@
+O Claude Tag agora está disponível para todos no Slack! 💬
+
+Em 8 de dezembro, a Anthropic anunciou que o Claude Tag saiu do beta nos planos Team e Enterprise. Você marca @Claude numa conversa do Slack para entregar um trabalho, e convidado para um canal ele participa como mais um membro do time.
+🔌 Novo desde o beta: conectores pessoais, mensagens diretas em grupo e canais compartilhados do Slack Connect (liberados por admins)
+🐛 Exemplos da Anthropic: bug reportado vira rascunho de pull request; pergunta de dados vira consulta e gráfico
+📈 Mais de 20.000 organizações em mais de 100 países usam toda semana, segundo a empresa
+🔒 Começa sem acesso próprio a sistemas externos; admins escolhem canais e conectores
+💰 Sem cobrança por pessoa para adicionar ao Slack; o trabalho em canais é cobrado por uso, com limites de gasto
+⚠️ Não vale para retenção zero, chaves próprias nem HIPAA, e não oferece residência de dados
+
+Você marcaria o Claude no seu time? Conta nos comentários!
+Saiba mais em claude.com/resources/articles
+
+Fonte: Anthropic (claude.com/resources/articles) · Resumo e adaptação não oficial
+#Claude #Anthropic #InteligenciaArtificial #ZeniteWeb
