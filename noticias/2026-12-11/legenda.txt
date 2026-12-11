@@ -1,0 +1,16 @@
+O Claude Duet saiu da prévia e abriu sem lista de espera! 🎼
+
+Em 10 de dezembro, a Anthropic anunciou que o Claude Duet, o agente que cuida do trabalho de forma proativa, está disponível para os planos Pro, Max, Ultra e Team. Ele checa ferramentas conectadas, como e-mail e agenda, assume tarefas sem esperar um pedido e manda um resumo matinal.
+✅ Termina mais etapas sozinho e devolve para revisão
+🔕 Pergunta cerca de um terço menos antes de e-mail, agenda e documentos
+👀 Você vê o navegador dele e pode assumir quando quiser
+📱 App para iPhone, Android e Mac, ou claude.ai/duet
+🗓️ No plano Team, liga em 17 de dezembro; o Owner pode ligar antes ou manter desligado
+🌍 Mais de 150 países, menos o Espaço Econômico Europeu, o Reino Unido e a Suíça; o Brasil não é citado por nome
+⚠️ Pede aprovação antes de ações de mais risco, mas nem sempre pergunta, como em tarefas agendadas
+
+Que tarefa você delegaria primeiro? Conta nos comentários!
+Saiba mais em claude.com/resources/articles
+
+Fonte: Anthropic (claude.com/resources/articles) · Resumo e adaptação não oficial
+#Claude #Anthropic #InteligenciaArtificial #ZeniteWeb
