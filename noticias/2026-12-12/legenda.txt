@@ -1,0 +1,15 @@
+A Anthropic atualizou a avaliação de riscos e adiou o treino do próximo modelo! 🛡️
+
+Em 10 de dezembro, a empresa atualizou duas partes do Relatório de Risco de agosto:
+🤝 Alinhamento: o risco continua "baixo", mas aumentou desde agosto, não por um incidente específico, e sim porque o "Model 7" é bem mais capaz e fica mais difícil ter certeza
+🤖 IA automatizando a própria pesquisa: passou de "baixo" para "incerto"; o motivo principal é a segurança contra o roubo dos pesos dos modelos
+⏸️ O pré-treino do próximo modelo de ponta fica para janeiro, ou mais, enquanto segurança e alinhamento melhoram
+⏳ Em teste: espera de 14 dias antes de usar novos modelos em pesquisa de capacidades
+🔒 Servidores restritos para treinar e rodar os modelos mais capazes
+ℹ️ A página não traz números nem limites; o próximo relatório completo sai "nos próximos meses"
+
+Adiar um modelo por segurança é a atitude certa? Conta nos comentários!
+Saiba mais em anthropic.com/news
+
+Fonte: Anthropic (anthropic.com/news) · Resumo e adaptação não oficial
+#Claude #Anthropic #InteligenciaArtificial #ZeniteWeb
