@@ -1,0 +1,16 @@
+Seis passos da Anthropic para se defender na era da IA! 🛡️
+
+Em 11 de dezembro, Michael Moore, líder de cibersegurança da Anthropic, publicou o primeiro texto de uma série de guias. A ideia: a IA ajuda quem ataca e quem defende, e o artigo prevê que, no longo prazo, ela vai favorecer a defesa, mas quem protege sistemas deve agir já.
+🌐 Reduza o que está exposto na internet
+🩹 Corrija falhas críticas de sistemas expostos em até 24 horas
+🔑 Use chaves de acesso (passkeys), sem SMS ou ligação como plano B
+🧾 Corte acessos permanentes e troque chaves antigas
+🛡️ Instale EDR, programa de proteção, nos computadores
+📜 Guarde os registros (logs) bem além de 90 dias
+ℹ️ Profissionais de segurança podem se candidatar a mais acesso aos modelos mais capazes em cibersegurança; critérios e prazos a página não informa
+
+Sua empresa já usa chaves de acesso? Conta nos comentários!
+Saiba mais em claude.com/resources/articles
+
+Fonte: Anthropic (claude.com/resources/articles) · Resumo e adaptação não oficial
+#Claude #Anthropic #InteligenciaArtificial #ZeniteWeb
