@@ -1,0 +1,14 @@
+O Dispatch do Claude Cowork foi aposentado! 📦
+
+Em 11 de dezembro, a Anthropic avisou que o Dispatch, no Claude Cowork, foi aposentado para todos. Não dá mais para enviar mensagens do Dispatch, e as tarefas agendadas criadas nele deixam de rodar no seu computador.
+☁️ Segundo a empresa, o Cowork agora roda na nuvem: você começa e acompanha tarefas pela web, pelo computador ou pelo celular
+⚠️ A memória e as conversas do Dispatch não migram sozinhas: é preciso salvar
+⚙️ No computador usado com o Dispatch, vá em Settings > Desktop app e baixe memória, conversas e lista de tarefas (em qualquer plano, se a organização permitir)
+📁 Nos planos Pro, Max e Ultra, também dá para copiar tudo para um projeto privado
+⏳ As opções ficam por pelo menos 30 dias depois que o aviso apareceu para você; a página não dá data exata
+
+Você usava o Dispatch? Conta nos comentários!
+Saiba mais em claude.com/changelog
+
+Fonte: Anthropic (claude.com/changelog) · Resumo e adaptação não oficial
+#Claude #Anthropic #InteligenciaArtificial #ZeniteWeb
