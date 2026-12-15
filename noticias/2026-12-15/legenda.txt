@@ -1,0 +1,14 @@
+Agora você pode pedir ao Claude um widget para a tela do celular! 📱
+
+Em 14 de dezembro, a Anthropic anunciou, em beta, widgets pessoais: você descreve o que quer ver na tela inicial e o Claude monta. Dá para pedir ajustes depois, no chat.
+📅 Exemplos da Anthropic: preparo de reunião com botão para entrar, contagem regressiva de lançamento, placar de pickleball e, no Android, lista de pedidos da loja
+🔄 Atualiza em geral a cada 15 a 60 minutos, mesmo com o app fechado; sem abrir o app por sete dias, as atualizações pausam
+🔌 Cada widget usa um app conectado ou sites aprovados; a maioria dos conectores de saúde e finanças não é aceita
+📊 Criar e atualizar contam no limite do plano
+✅ Beta nos planos Pro, Max e Ultra, no iPhone e iPad com iOS 26.4 ou mais novo e no Android 12 ou mais novo (Free, Team, países e idiomas: a Anthropic não informou)
+
+Que widget você pediria? Conta nos comentários!
+Saiba mais em claude.com/resources/articles
+
+Fonte: Anthropic (claude.com/resources/articles) · Resumo e adaptação não oficial
+#Claude #Anthropic #InteligenciaArtificial #ZeniteWeb
