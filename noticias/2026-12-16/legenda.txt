@@ -1,0 +1,15 @@
+A Anthropic interrompeu o uso do Claude numa operação de recrutamento enganoso! 🛡️
+
+Em 15 de dezembro, a Anthropic publicou um relatório: junto com OpenAI e Meta, detectou e interrompeu atividade que atraía estrangeiros, com ofertas de trabalho sem combate, para a guerra da Rússia contra a Ucrânia. Um aviso automático em setembro de 2026 levou à descoberta de ao menos 12 contas de uma operação maior.
+🎯 Os alvos eram pessoas em situação econômica frágil em países de baixa renda
+🗂️ O Claude foi usado em tarefas de bastidores, como cadastro, roteiros de recrutamento e um app
+🚫 Ele se recusou a falsificar documentos
+🔎 A empresa diz que, visto um pedido por vez, quase tudo parecia rotina de uma empresa de software
+📊 Cerca de 190 pessoas entraram no funil em setembro; ao menos 15 chegaram à Rússia e uma foi registrada como alistada
+🤝 A Anthropic baniu as contas, criou novos métodos de detecção e compartilhou indicadores com outras plataformas
+
+Como plataformas devem detectar redes assim? Conta nos comentários!
+Saiba mais em anthropic.com/news
+
+Fonte: Anthropic (anthropic.com/news) · Resumo e adaptação não oficial
+#Claude #Anthropic #InteligenciaArtificial #ZeniteWeb
