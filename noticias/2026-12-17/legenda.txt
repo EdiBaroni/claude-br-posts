@@ -1,0 +1,14 @@
+O Claude no Outlook, Word e PowerPoint ganhou novidades! 📎
+
+Em 16 de dezembro, a Anthropic anunciou novidades dos complementos do Claude para o Microsoft 365:
+✉️ Claude para Outlook: ajuda a pôr em dia e-mails não lidos e a redigir respostas; você diz se o rascunho ficou formal ou longo demais e ele guarda para os próximos
+📝 Claude para Word: edições em markup da outra parte voltam como alterações rastreadas, listadas num só lugar para você aceitar ou rejeitar
+📊 Claude para PowerPoint: monta vários slides ao mesmo tempo, segue o visual do seu modelo e escolhe gráficos que combinam com os dados
+🔒 Equipes de segurança têm controles no Enterprise, como Compliance API e chaves próprias
+✅ Outlook em todos os planos pagos; Word e PowerPoint em Pro, Max, Team e Enterprise (Free, licenças da Microsoft, países e idiomas: a Anthropic não informou)
+
+Qual programa você mais quer ajuda? Conta nos comentários!
+Saiba mais em claude.com/resources/articles
+
+Fonte: Anthropic (claude.com/resources/articles) · Resumo e adaptação não oficial
+#Claude #Anthropic #InteligenciaArtificial #ZeniteWeb
