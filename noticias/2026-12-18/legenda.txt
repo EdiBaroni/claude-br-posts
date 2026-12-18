@@ -1,0 +1,14 @@
+Agora dá para falar em vez de digitar com o Claude! 🎙️
+
+Em 17 de dezembro, a Anthropic anunciou novidades de voz:
+💻 Quick write (beta): ditado em quase qualquer app do computador (macOS, Windows e Linux). Ligue em Settings > Desktop app > Quick write > Dictate anywhere e segure Right Command (Mac) ou Right Ctrl (Windows e Linux) enquanto fala
+🔒 Só escuta enquanto você segura o atalho e não tira capturas de tela; o áudio não é guardado, mas pedidos e ditados ficam salvos como texto
+🌎 Ditado em 60 idiomas (antes 23) e modo de voz em 50 (antes 15); o português está nas duas listas, escrito só como "Portuguese"
+🗣️ Tradução ao vivo (beta) no iPhone e no Android, nos planos Pro, Max e Ultra
+✅ Quick write em beta nos planos Free, Pro, Max e Ultra; ainda não no Team nem no Enterprise (países: a Anthropic não informou)
+
+Você ditaria seus textos? Conta nos comentários!
+Saiba mais em claude.com/resources/articles
+
+Fonte: Anthropic (claude.com/resources/articles) · Resumo e adaptação não oficial
+#Claude #Anthropic #InteligenciaArtificial #ZeniteWeb
