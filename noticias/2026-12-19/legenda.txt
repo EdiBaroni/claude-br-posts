@@ -1,0 +1,15 @@
+O Claude vai bloquear pesquisa sobre treino de modelos de IA! 🛡️
+
+Em 18 de dezembro, Sam McCandlish, cofundador e responsável pela Política de Escalonamento Responsável da Anthropic, anunciou novas salvaguardas:
+🚫 A partir do próximo modelo Opus, o Claude vai barrar pesquisa sobre pré-treinamento de modelos de linguagem (dados, tokenizadores, arquiteturas, otimizadores e escala, em todos os tamanhos)
+↩️ Nos apps, o pedido bloqueado cai automaticamente num modelo anterior do Claude; quem usa a API precisa optar
+🧠 Desde o Fable 5.2, a empresa fez mudanças de treino nos modelos públicos para limitar o quanto eles melhoram em pesquisa de modelos de linguagem
+✅ Modelos que não são de linguagem, como financeiros, de recomendação e antifraude, não são alvo
+⚠️ Pode haver bloqueios por engano; os modelos internos da Anthropic não têm esses limites
+ℹ️ A página não dá data de início nem diz como reportar bloqueios indevidos
+
+Limitar a IA em pesquisa de IA faz sentido? Conta nos comentários!
+Saiba mais em anthropic.com/news
+
+Fonte: Anthropic (anthropic.com/news) · Resumo e adaptação não oficial
+#Claude #Anthropic #InteligenciaArtificial #ZeniteWeb
