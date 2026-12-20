@@ -1,0 +1,14 @@
+O Claude navegando por você ganhou logins salvos e códigos de verificação! 🔐
+
+Em 18 de dezembro, a Anthropic anunciou três novidades para tarefas em que o Claude usa o navegador:
+💾 Logins salvos (beta): escolha "Save for next time" ao entrar em um site; os campos de senha ficam ocultos para o Claude, e por padrão você aprova cada login com sua passkey
+⚠️ Em "Always allow", o Claude entra sem perguntar na maioria dos casos, e a Anthropic guarda a chave e pode abrir a senha
+🔢 Formulário seguro: PINs e chaves de API vão num formulário, e não no chat
+📧 Códigos de verificação: o Claude acha o código num app conectado e preenche depois do seu OK
+✅ Logins salvos: Pro, Max e Ultra, nos EUA, aos poucos; códigos: Team, Pro, Max e Ultra (Enterprise liga em 19 de janeiro de 2027)
+
+Você deixaria o Claude entrar nos seus sites? Conta nos comentários!
+Saiba mais em claude.com/changelog
+
+Fonte: Anthropic (claude.com/changelog) · Resumo e adaptação não oficial
+#Claude #Anthropic #InteligenciaArtificial #ZeniteWeb
