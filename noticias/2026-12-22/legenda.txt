@@ -1,0 +1,14 @@
+Chegaram o Claude Opus 5.6 e o Claude Sonnet 5.6! 🚀
+
+Em 21 de dezembro, a Anthropic lançou dois novos modelos, com disponibilidade geral e os mesmos preços dos modelos 5.5:
+🧠 Opus 5.6: segundo a Anthropic, pode trabalhar por horas com pouca orientação em tarefas complexas
+🆓 Sonnet 5.6: vira o modelo padrão do plano gratuito
+💻 Os dois estão em todos os planos pagos, nos apps e no Claude Code
+🛠️ API: claude-opus-5-6 e claude-sonnet-5-6; no Sonnet 5.6 o pensamento fica sempre ligado
+🏢 No Enterprise, vêm desligados por padrão até um dono da organização ativar
+
+Você vai testar o novo Claude? Conta nos comentários!
+Saiba mais em anthropic.com/claude-opus-5-6-and-sonnet-5-6
+
+Fonte: Anthropic (anthropic.com/claude-opus-5-6-and-sonnet-5-6) · Resumo e adaptação não oficial
+#Claude #Anthropic #InteligenciaArtificial #ZeniteWeb
