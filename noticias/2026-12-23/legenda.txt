@@ -1,0 +1,14 @@
+A Anthropic atualizou a constituição do Claude! 📜
+
+Em 21 de dezembro saiu a versão 2 do documento que descreve o caráter e o comportamento que a empresa busca ao treinar o Claude:
+✂️ A Anthropic encurtou o texto de forma significativa
+🧭 O ponto de partida agora é o papel e o caráter do Claude
+🤝 Nova parte sobre trabalhar com outros agentes de IA, inclusive cópias do Claude
+🛡️ A segurança segue como prioridade mais alta; o texto diz que o Claude não deve denunciar por conta própria sem autorização
+🔓 Licença CC0: qualquer pessoa pode ler e reusar
+
+Que regra você daria ao Claude? Conta nos comentários!
+Saiba mais em anthropic.com/news/updating-claudes-constitution
+
+Fonte: Anthropic (anthropic.com/news/updating-claudes-constitution) · Resumo e adaptação não oficial
+#Claude #Anthropic #InteligenciaArtificial #ZeniteWeb
