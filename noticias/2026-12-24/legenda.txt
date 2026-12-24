@@ -1,0 +1,14 @@
+Já pensou em descrever um objeto e receber um modelo 3D pronto? O Claude 3D Builds faz isso! 🧱
+
+Em 21 de dezembro, a Anthropic apresentou a novidade, em beta (fase de testes):
+✏️ Projetar: parta de uma descrição, foto, desenho ou arquivo CAD, e peça ajustes ao Claude
+🧪 Testar: simulação e teste de esforço dão uma estimativa de onde a peça pode dobrar ou quebrar
+🖨️ Construir: peças e instruções passo a passo; exporte STL ou 3MF para imprimir, ou STEP para CAD
+⚠️ É só uma estimativa: teste na vida real qualquer peça que sustente peso ou envolva segurança
+✅ Em beta nos planos Pro, Max e Ultra, na web, no app de computador e no iOS e Android
+
+O que você criaria? Conta nos comentários!
+Saiba mais em claude.com/changelog
+
+Fonte: Anthropic (claude.com/changelog) · Resumo e adaptação não oficial
+#Claude #Anthropic #InteligenciaArtificial #ZeniteWeb
