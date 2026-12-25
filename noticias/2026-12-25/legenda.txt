@@ -1,0 +1,14 @@
+Os projetos do Claude agora podem mandar mensagens uns para os outros! 💬
+
+Em 22 de dezembro, a Anthropic anunciou a novidade, em beta (fase de testes):
+🔗 Um projeto pode enviar mensagens para os seus outros projetos
+🔔 Na primeira vez, o Claude pede sua permissão: "Allow once" (só desta vez) ou "Always allow" (sempre)
+⚙️ Dá para desligar as mensagens de um projeto nas configurações dele
+⚠️ A função pode mudar durante o beta
+✅ Em beta nos planos Pro, Max e Ultra, nos apps do Claude
+
+Você usa projetos no Claude? Conta nos comentários!
+Saiba mais em claude.com/changelog
+
+Fonte: Anthropic (claude.com/changelog) · Resumo e adaptação não oficial
+#Claude #Anthropic #InteligenciaArtificial #ZeniteWeb
